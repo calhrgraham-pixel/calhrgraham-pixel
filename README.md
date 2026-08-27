@@ -1,6 +1,6 @@
 # Hey! I'm Cal Graham
 
-I'm a second-year **Computer Science** student at the **Illinois Institute of Technology**, pursuing a minor in **Game Design & Experiential Media** and planning an accelerated Master's in **Artificial Intelligence**. I'm passionate about problem-solving, game development, and building innovative entertainment experiences through code.
+I'm a third-year **Computer Science** student at **Illinois Institute of Technology**, pursuing a minor in **Game Design & Experiential Media** and an accelerated Master's in **Artificial Intelligence**. I'm passionate about problem-solving, game development, and building innovative entertainment experiences through code.
 
 ---
 
@@ -15,8 +15,15 @@ I'm a second-year **Computer Science** student at the **Illinois Institute of Te
 
 ## Experience
 
-**Part-Time Game Developer** · Rackico Games / Stratton Studios · Los Angeles, CA
-*June 2024 – Present*
+**Legal Technology/AI Automation Intern** · The Simon Law Group · Phoenix, AZ
+*May 2026 – August 2026*
+- Developed automated workflows to streamline case management processes
+- Assisted in the integration of legal technology tools
+- Collaborated with attorneys to identify areas for process improvement through automation
+- Conducted testing and troubleshooting of automated systems
+  
+**Game Programmer** · Rackico Games / Stratton Studios · Los Angeles, CA
+*June 2024 – August 2026*
 - Collaborated with design leads on an in-development computer/mobile RPG
 - Provided in-depth notes and reports on newly deployed game systems
 - Implemented console controller input to port the game to Xbox, PlayStation & Nintendo Switch
