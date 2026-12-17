@@ -64,49 +64,27 @@ I'm a third-year **Computer Science** student at **Illinois Institute of Technol
 
 **Languages:**
 
-<img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-b07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/HTML5-e34c26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-<img src="https://img.shields.io/badge/CSS3-563d7c?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-<img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C">
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-<img src="https://img.shields.io/badge/C%23-178600?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
+<img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Python"><img src="https://img.shields.io/badge/Java-b07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"><img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white" alt="SQL"><img src="https://img.shields.io/badge/HTML5-e34c26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"><img src="https://img.shields.io/badge/CSS3-563d7c?style=for-the-badge&logo=css3&logoColor=white" alt="CSS"><img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"><img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"><img src="https://img.shields.io/badge/C%23-178600?style=for-the-badge&logo=csharp&logoColor=white" alt="C#">
 
 **Data & Databases:**
 
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"><img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
 
 **Frameworks:**
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"><img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
 
 **Game Engines:**
 
-<img src="https://img.shields.io/badge/Unity-222c37?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
-<img src="https://img.shields.io/badge/GameMaker-71b417?style=for-the-badge&logo=gamemaker&logoColor=white" alt="GameMaker">
-<img src="https://img.shields.io/badge/Godot-478cbf?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot">
+<img src="https://img.shields.io/badge/Unity-222c37?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"><img src="https://img.shields.io/badge/GameMaker-71b417?style=for-the-badge&logo=gamemaker&logoColor=white" alt="GameMaker"><img src="https://img.shields.io/badge/Godot-478cbf?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot">
 
 **Developer Tools:**
 
-<img src="https://img.shields.io/badge/Git-f34f29?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/VS_Code-007acc?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-<img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse">
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-<img src="https://img.shields.io/badge/Jira-0052cc?style=for-the-badge&logo=jira&logoColor=white" alt="Jira">
-<img src="https://img.shields.io/badge/Trello-0052cc?style=for-the-badge&logo=trello&logoColor=white" alt="Trello">
-<img src="https://img.shields.io/badge/SolidWorks-cc0000?style=for-the-badge&logoColor=white" alt="SolidWorks">
+<img src="https://img.shields.io/badge/Git-f34f29?style=for-the-badge&logo=git&logoColor=white" alt="Git"><img src="https://img.shields.io/badge/VS_Code-007acc?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"><img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse"><img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"><img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"><img src="https://img.shields.io/badge/Jira-0052cc?style=for-the-badge&logo=jira&logoColor=white" alt="Jira"><img src="https://img.shields.io/badge/Trello-0052cc?style=for-the-badge&logo=trello&logoColor=white" alt="Trello"><img src="https://img.shields.io/badge/SolidWorks-cc0000?style=for-the-badge&logoColor=white" alt="SolidWorks">
 
 **Office Suites:**
 
-<img src="https://img.shields.io/badge/Microsoft_365-d83b01?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft 365">
-<img src="https://img.shields.io/badge/Google_Suite-34a853?style=for-the-badge&logo=google&logoColor=white" alt="Google Suite">
+<img src="https://img.shields.io/badge/Microsoft_365-d83b01?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft 365"><img src="https://img.shields.io/badge/Google_Suite-34a853?style=for-the-badge&logo=google&logoColor=white" alt="Google Suite">
 
 ---
 
